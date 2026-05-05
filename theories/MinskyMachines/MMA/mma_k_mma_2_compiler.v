@@ -26,8 +26,8 @@ Section mma_k_mma_2_compiler.
 
   (* s and r are the first two registers in pos (2+n) *)
 
-  Abbreviation s := (pos0 : pos (2+n)).  (* spare register *)
-  Abbreviation r := (pos1 : pos (2+n)).  (* register storing ⦉a,b,c⦊ *)
+  Notation s := (pos0 : pos (2+n)).  (* spare register *)
+  Notation r := (pos1 : pos (2+n)).  (* register storing ⦉a,b,c⦊ *)
 
   Let simul (v : vec nat (k+n)) (w : vec nat (2+n)) : Prop :=
         let (v1,v2) := vec_split _ _ v in 

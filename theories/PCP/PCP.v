@@ -7,10 +7,10 @@ Import ListNotations.
 
 
 (* A string is a list of symbols. *)
-Abbreviation string := list.
+Notation string := list.
 
 (* A card a is a pair of the upper string x and the lower string y. *)
-Abbreviation card := (fun X => string X * string X)%type.
+Notation card := (fun X => string X * string X)%type.
 
 (* A stack is a list of cards. *)
 Definition stack X := list (card X).

@@ -83,10 +83,10 @@ Section LBI_Fragment.
     intros ((Σ,p),(x,y)).
     exists (acm2_to_BI_form Σ x y p µ Hµ); split; intros H.
     + red in H.
-      apply acm2_to_BI_correctness with (Hµ' := Hµ) in H; trivial.
-      apply acm2_to_BI_correctness; trivial.
-    + apply acm2_to_BI_correctness in H.
-      red; apply acm2_to_BI_correctness with (Hµ' := Hµ); trivial. 
+      destruct (acm2_to_BI_correctness Σ x y p µ Hµ cut) as [H1 [H2 [H3 H4]]].
+      apply H2; apply H1; exact H.
+    + destruct (acm2_to_BI_correctness Σ x y p µ Hµ cut) as [H1 [H2 [H3 H4]]].
+      red; apply H4; apply H3; exact H.
   Qed.
 
   Hint Resolve reduces_transitive embed_reduction_LBI relative_reduction_LBI : core.
@@ -105,8 +105,12 @@ Section HBI.
     apply reduces_dependent; exists.
     intros ((Σ,p),(x,y)).
     exists (acm2_to_BI_form Σ x y p (λ _, true) (λ _ _, eq_refl)); split; intros H; red in H |- *.
-    + do 3 apply acm2_to_BI_correctness with (Hµ' := λ _ _, eq_refl) (cut := BI_with_cut) in H; trivial.
-    + do 1 apply acm2_to_BI_correctness with (Hµ' := λ _ _, eq_refl) (cut := BI_with_cut); trivial.
+    + destruct (acm2_to_BI_correctness Σ x y p (λ _ : BI_conn, true) (λ _ _, eq_refl) BI_with_cut)
+        as [H1 [H2 [H3 _]]].
+      exact (H3 (H2 (H1 H))).
+    + destruct (acm2_to_BI_correctness Σ x y p (λ _ : BI_conn, true) (λ _ _, eq_refl) BI_with_cut)
+        as [_ [_ [_ H4]]].
+      exact (H4 H).
   Qed.
 
   Hint Resolve reduces_transitive embed_reduction_HBI relative_reduction_HBI : core.

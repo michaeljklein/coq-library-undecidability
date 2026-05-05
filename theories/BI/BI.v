@@ -100,8 +100,8 @@ Section Logic_Bunched_Implications.
   Notation "A '-⊙[' h ']' B" := (@BI_form_impl _ h A B) (at level 62, right associativity, format "A -⊙[ h ] B").
   Notation "A '⩒[' h ']' B" := (BI_form_disj h A B) (at level 61, left associativity, format "A ⩒[ h ] B").
 
-  Abbreviation øₐ := ø[BI_addi].
-  Abbreviation øₘ := ø[BI_mult].
+  Notation øₐ := ø[BI_addi].
+  Notation øₘ := ø[BI_mult].
 
   Notation "Γ '⊛ₐ' Δ" := (Γ ⊛[BI_addi] Δ) (at level 65, left associativity, format "Γ  ⊛ₐ  Δ").
   Notation "Γ '⊛ₘ' Δ" := (Γ ⊛[BI_mult] Δ) (at level 65, left associativity, format "Γ  ⊛ₘ  Δ").
@@ -220,7 +220,7 @@ Section Hilbert_Calculus.
       in a conservative way, that is without impacting the rest 
       of the logic *)
  
-  Abbreviation µ := (λ _ : BI_conn, true).
+  Notation µ := (λ _ : BI_conn, true).
 
   Notation "⊤" := (@BI_form_unit µ _ BI_addi eq_refl).
   Notation "1" := (@BI_form_unit µ _ BI_mult eq_refl).

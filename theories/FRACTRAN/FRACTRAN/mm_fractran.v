@@ -109,7 +109,7 @@ Proof.
       rewrite <- H1; apply in_or_app; simpl; auto.
 Qed.
 
-Local Abbreviation divides_mult_inv := prime_div_mult.
+Local Notation divides_mult_inv := prime_div_mult.
 
 Local Ltac inv H := inversion H; subst; clear H.
 

@@ -1,7 +1,7 @@
 (* * Second-Order Logic *)
 
 From Stdlib Require Import Vector Arith.
-Abbreviation vec := Vector.t.
+Notation vec := Vector.t.
 
 
 (* ** Syntax *)

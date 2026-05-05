@@ -135,7 +135,7 @@ Section Positions.
         * rewrite IH. now exists (S n).
   Qed.
 
-  Abbreviation nthe n A := (nth_error A n).
+  Notation nthe n A := (nth_error A n).
   
   Lemma nthe_length A n :
     length A > n -> { x | nthe n A = Some x }.
@@ -172,7 +172,7 @@ Section Positions.
 
 End Positions.
 
-Abbreviation nthe n A := (nth_error A n).
+Notation nthe n A := (nth_error A n).
 
 Lemma pos_nth X d (x : X) l n def : pos d x l = Some n -> nth n l def = x.
 Proof.

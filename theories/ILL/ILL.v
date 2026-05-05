@@ -22,7 +22,7 @@ Local Infix "~p" := (@Permutation _) (at level 70).
     - full fragment with or without cut
 *)
 
-Abbreviation ill_vars := nat.
+Notation ill_vars := nat.
 
 Inductive ill_connective := ill_with | ill_limp | ill_times | ill_plus.
 Inductive ill_constant := ill_1 | ill_bot | ill_top.

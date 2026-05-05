@@ -23,7 +23,7 @@ Set Implicit Arguments.
 
 (* * Decidability of FSAT for monadic signatures *)
 
-Local Abbreviation ø := vec_nil.
+Local Notation ø := vec_nil.
 
 Section Σ1_model.
 

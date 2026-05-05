@@ -3,7 +3,7 @@ From Stdlib Require Import List Lia Program.Program.
 From Undecidability.HOU Require Import std.std axioms.
 From Stdlib Require Import RelationClasses Morphisms Init.Wf Init.Nat Setoid.
 From Undecidability.HOU Require Import calculus.calculus second_order.goldfarb.encoding.
-From Stdlib Require Import Finite Arith.Wf_nat.
+From Stdlib Require Import Arith.Wf_nat.
 Import ListNotations ArsInstances.
 
 
@@ -30,9 +30,9 @@ Section Multiplication.
   Proof. injection 1; eauto. Qed.
 
 
-  Abbreviation r := (var 2).
-  Abbreviation A := (var 1).
-  Abbreviation B := (var 0).
+  Notation r := (var 2).
+  Notation A := (var 1).
+  Notation B := (var 0).
 
   Let σ p q :=  B .: A .: ⟨enc p A, enc q B⟩ ::: Nil .: (add 2) >> var.
   Let τ :=  Succ B .: enc n A .: Nil .:((add 2) >> var).

@@ -31,7 +31,7 @@ Import Datatypes (id).
 
 Set Default Goal Selector "!".
 
-#[local] Abbreviation step := wCBN_step.
+#[local] Notation step := wCBN_step.
 
 Module Argument.
 

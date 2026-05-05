@@ -192,7 +192,7 @@ Section remove_self_loops.
 
   Variable P : list (mm_instr (pos n)).
 
-  Abbreviation lP := (length P).
+  Notation lP := (length P).
 
   Let R : list (mm_instr (pos (S n))) := 
                                    DEC pos0 0 

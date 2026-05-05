@@ -111,8 +111,8 @@ where "s ≈ t" := (bt_equiv s t).
 #[export] Hint Constructors bt_equiv : core.
 
 Local Notation "s ≉ t" := (~ s ≈ t).
-Abbreviation bte_refl := in_bte_refl.
-Abbreviation bte_trans := in_bte_tran.
+Notation bte_refl := in_bte_refl.
+Notation bte_trans := in_bte_tran.
  
 Fact bte_sym x y : x ≈ y <-> y ≈ x.
 Proof. split; auto. Qed.

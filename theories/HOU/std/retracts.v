@@ -34,7 +34,7 @@ Proof.
 Qed.
 
 
-From Stdlib Require Import Finite.
+Definition Injective {A B} (f : A -> B) := forall x y, f x = f y -> x = y.
 
 Section Properties.
   Variable (X Y: Type).

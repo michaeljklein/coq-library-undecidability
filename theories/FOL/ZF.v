@@ -15,7 +15,7 @@ Import ZFSignature.
 Export ZFSignature.
 (* ** Problems *)
 
-Abbreviation extensional M :=
+Notation extensional M :=
   (forall x y, @i_atom _ ZF_pred_sig _ M equal ([x; y]) <-> x = y).
 
 (* Semantic entailment restricted to core axioms (without sep and rep) with equality axioms. *)

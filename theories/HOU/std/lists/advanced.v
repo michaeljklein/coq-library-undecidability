@@ -3,7 +3,7 @@ Import ListNotations.
 From Undecidability.HOU Require Import std.tactics std.lists.basics std.decidable. 
 
 (* nth *)
-Abbreviation nth := nth_error. 
+Notation nth := nth_error. 
 
 Section Nth.
 

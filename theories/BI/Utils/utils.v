@@ -66,8 +66,8 @@ Module BI_notations.
   Notation "'ø[' k ']'" := (BI_bunch_unit _ _ k) (at level 0, no associativity, format "ø[ k ]").
   Notation "Γ '⊛[' k ']' Δ" := (BI_bunch_comp k Γ Δ) (at level 65, left associativity, format "Γ  ⊛[ k ]  Δ").
 
-  Abbreviation øₐ := ø[BI_addi].
-  Abbreviation øₘ := ø[BI_mult].
+  Notation øₐ := ø[BI_addi].
+  Notation øₘ := ø[BI_mult].
   Notation "Γ '⊛ₐ' Δ" := (Γ ⊛[BI_addi] Δ) (at level 65, left associativity, format "Γ  ⊛ₐ  Δ").
   Notation "Γ '⊛ₘ' Δ" := (Γ ⊛[BI_mult] Δ) (at level 65, left associativity, format "Γ  ⊛ₘ  Δ").
 

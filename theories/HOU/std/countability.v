@@ -1,6 +1,5 @@
 Set Implicit Arguments.
-From Stdlib Require Import Finite.
-From Undecidability.HOU Require Import std.decidable.
+From Undecidability.HOU Require Import std.decidable std.retracts.
   
 Inductive diag: nat -> nat -> Type :=
   | diagB: diag 0 0

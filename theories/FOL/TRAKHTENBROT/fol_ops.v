@@ -70,8 +70,8 @@ Proof.
   + split; intros ? k; apply H; auto. 
 Qed.
 
-Abbreviation forall_equiv := (@fol_quant_sem_ext _ fol_fa).
-Abbreviation exists_equiv := (@fol_quant_sem_ext _ fol_ex).
+Notation forall_equiv := (@fol_quant_sem_ext _ fol_fa).
+Notation exists_equiv := (@fol_quant_sem_ext _ fol_ex).
 
 Tactic Notation "fol" "equiv" "fa" := apply forall_equiv.
 Tactic Notation "fol" "equiv" "ex" := apply exists_equiv.

@@ -1,6 +1,6 @@
 Set Implicit Arguments.
 From Undecidability.HOU Require Import calculus.prelim calculus.terms calculus.syntax std.std.
-From Stdlib Require Import Morphisms Lia Finite. 
+From Stdlib Require Import Morphisms Lia .
 
 (* * Semantics **)
 Section Semantics.
@@ -23,7 +23,7 @@ Section Semantics.
   Hint Constructors step star : core.
   
   Notation "s ▷ t" := (evaluates step s t) (at level 60).
-  Abbreviation normal := (Normal step).
+  Notation normal := (Normal step).
 
 
   (* ** Compatibility Properties *)
@@ -273,7 +273,7 @@ End Semantics.
 Notation "s > t" := (step s t) (at level 70).
 Notation "s >* t" := (star step s t) (at level 70).
 Notation "s ▷ t" := (evaluates step s t) (at level 60).
-Abbreviation normal := (Normal step).
+Notation normal := (Normal step).
 
 #[export] Hint Constructors step star : core.
 

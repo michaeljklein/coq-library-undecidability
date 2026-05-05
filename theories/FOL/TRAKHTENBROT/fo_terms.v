@@ -194,7 +194,7 @@ Section first_order_terms.
 
 End first_order_terms.
 
-Abbreviation fol_term := (fun Σ => fo_term (ar_syms Σ)).
+Notation fol_term := (fun Σ => fo_term (ar_syms Σ)).
 
 Arguments in_var { _ _ }.
 Arguments in_fot { _ _ }.
@@ -214,7 +214,7 @@ Section fo_term_extra.
 
   Variable (Σ : fo_signature).
 
-  Abbreviation 𝕋 := (fol_term Σ).
+  Notation 𝕋 := (fol_term Σ).
 
   Implicit Type t : 𝕋.
 
@@ -345,7 +345,7 @@ Section semantics.
   Variable (Σ : fo_signature) 
            (X : Type) (M : fo_model Σ X).
 
-  Abbreviation 𝕋 := (fol_term Σ).
+  Notation 𝕋 := (fol_term Σ).
 
   Implicit Type φ : nat -> X.
 

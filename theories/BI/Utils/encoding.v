@@ -48,7 +48,7 @@ Definition BI_fragment_impl_conj_unit c :=
   | _               => false  (* no other connective *)
   end.
 
-#[local] Abbreviation µ := BI_fragment_impl_conj_unit.
+#[local] Notation µ := BI_fragment_impl_conj_unit.
 
 #[local] Notation "⨂ₘ" := BI_list_mult.
 
@@ -300,7 +300,7 @@ Section ACM2_to_BI.
     | FORKₐ p _ _ => p
     end.
     
-  Abbreviation src := acm2_instr_src.
+  Notation src := acm2_instr_src.
 
   (** We start from a list of instructions Σ
       and a list of location over approximating
@@ -310,8 +310,8 @@ Section ACM2_to_BI.
   Variables (Σ : _) (l : _) (HΣl : ∀i, i ∊ Σ → src i ∊ l).
 
   (* Names for the two counters *)
-  Abbreviation α := true.
-  Abbreviation β := false.
+  Notation α := true.
+  Notation β := false.
 
   (** This is a "positive" encoding of 2-ACM in
       the (⩑,-∗) linear fragment of BI (ie IMLL)
@@ -333,7 +333,7 @@ Section ACM2_to_BI.
     | STOPₐ p     => 1 -∗ £(inl p)
     end.
 
-  Abbreviation encᵢ := acm2_instr_to_BI.
+  Notation encᵢ := acm2_instr_to_BI.
   Notation "![ γ ] φ" := (BI_pseudo_exp γ φ).
 
   Definition acm2_ctx_to_BI x y :=
@@ -341,7 +341,7 @@ Section ACM2_to_BI.
     ++ repeat £(inr β) y 
     ++ list_prod (λ p i, ![£(inl p)](encᵢ i)) l Σ.
 
-  Abbreviation enc := acm2_ctx_to_BI.
+  Notation enc := acm2_ctx_to_BI.
 
   (* enc x y collects all encodings of instruction 
      ![p](encᵢ i) for any location that might occur

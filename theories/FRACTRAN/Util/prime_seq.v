@@ -266,7 +266,7 @@ Proof.
     replace (n+S i) with (S (n+i)) by lia; ring.
 Qed.
 
-#[local] Abbreviation divides_mult_inv := prime_div_mult.
+#[local] Notation divides_mult_inv := prime_div_mult.
 
 Lemma not_prime_1 : ~ prime 1.
 Proof. intros [ [] ]; auto. Qed.

@@ -18,7 +18,7 @@ Set Default Goal Selector "!".
 
 Definition Arr (P Q : term -> Prop) (M : term) := forall N, P N -> Q (app M N).
 
-#[local] Abbreviation all P l := (fold_right and True (map P l)).
+#[local] Notation all P l := (fold_right and True (map P l)).
 
 Fixpoint interp (P : term -> Prop) (M : term) (s : sty) : Prop :=
   match s with

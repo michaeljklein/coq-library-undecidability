@@ -18,7 +18,7 @@ Section Categoricity.
   Hypothesis M1_correct : M1 ⊨ PA2.
   Hypothesis M2_correct : M2 ⊨ PA2.
 
-  (* Abbreviations *)
+  (* Notations *)
   Notation D1 := (M_domain M1).
   Notation D2 := (M_domain M2).
   Notation I1 := (M_interp M1).

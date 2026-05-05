@@ -122,7 +122,7 @@ Section TPS.
 
   Section HBI.
 
-    Abbreviation µ := (λ _ : BI_conn, true).
+    Notation µ := (λ _ : BI_conn, true).
 
     Variables (prop : Set) (s : prop → M → Prop).
 
@@ -183,7 +183,7 @@ Section TPS.
 
     Variables (µ : BI_conn → bool) (prop : Set) (s : prop → M → Prop).
 
-    Abbreviation µ' := (λ _ : BI_conn, true).
+    Notation µ' := (λ _ : BI_conn, true).
 
     Implicit Types (A : BI_form µ prop) (Γ : BI_bunch µ prop) (s : prop → M → Prop).
 

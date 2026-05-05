@@ -203,8 +203,8 @@ Section new.
 
 End new.
 
-Local Abbreviation Zero := false.
-Local Abbreviation One  := true.
+Local Notation Zero := false.
+Local Notation One  := true.
 
 Fixpoint div2 n : nat * bool :=
   match n with

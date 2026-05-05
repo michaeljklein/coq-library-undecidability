@@ -14,7 +14,7 @@ From Undecidability.Shared.Libs.DLW
 
 Set Implicit Arguments.
 
-Local Abbreviation power := (mscal mult 1).
+Local Notation power := (mscal mult 1).
 
 Section div_mult.
 

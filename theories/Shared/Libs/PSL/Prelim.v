@@ -7,12 +7,10 @@
 
 From Stdlib Require Export Bool Lia List Setoid Morphisms Arith.
 From Undecidability.Shared.Libs.PSL Require Export Tactics.
-From Stdlib Require Import Finite.
-
-Global Set Implicit Arguments. 
+Global Set Implicit Arguments.
 Global Unset Strict Implicit.
 Global Unset Printing Records.
 Global Unset Printing Implicit Defensive.
 
-Abbreviation injective := Finite.Injective.
-Abbreviation surjective := Finite.Surjective.
+Definition injective {A B} (f : A -> B) := forall x y, f x = f y -> x = y.
+Definition surjective {A B} (f : A -> B) := forall y, exists x, f x = y.

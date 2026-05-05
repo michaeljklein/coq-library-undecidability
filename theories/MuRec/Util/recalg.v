@@ -304,7 +304,7 @@ Section relational_semantics.
 
   (* Recursive functions can be interpreted in Coq as (functional) relations *)
 
-  Abbreviation natfun := (fun k => vec nat k -> nat -> Prop).
+  Notation natfun := (fun k => vec nat k -> nat -> Prop).
 
   Section defs.
 

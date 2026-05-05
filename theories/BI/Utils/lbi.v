@@ -16,8 +16,8 @@ Import BI_notations ListNotations.
 
 Module LBI_tactics.
 
-  Abbreviation lft := BI_left (only parsing).
-  Abbreviation rt := BI_right (only parsing).
+  Notation lft := BI_left (only parsing).
+  Notation rt := BI_right (only parsing).
 
   (* Given a bunch Γ and a list l (eg [lft;rt;lft ... ]) of
      left or right choices, outputs the context Δ[_] and the

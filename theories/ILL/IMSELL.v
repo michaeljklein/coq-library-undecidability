@@ -28,7 +28,7 @@ Section IMSELL.
             (bang_U : bang -> Prop)            (* universal modalities have structural rules *)
             .
 
-  Abbreviation Λ := bang.
+  Notation Λ := bang.
 
   Inductive imsell_form : Type :=
     | imsell_var  : var -> imsell_form
@@ -43,7 +43,7 @@ Section IMSELL.
 
   Notation "‼ Γ" := (imsell_lban Γ).
   Notation "u ≼ l" := (forall '(v,A), In (v,A) l -> bang_le u v) (at level 70).
-  Abbreviation U := bang_U.
+  Notation U := bang_U.
 
   Reserved Notation "l ⊢ x" (at level 70, no associativity).
 
@@ -140,7 +140,7 @@ End imsell3.
 
 Local Infix "≤" := (@IMSELL_le _) (at level 70).
 Local Notation "u ≰ v" := (~ u ≤ v) (at level 70).
-Local Abbreviation U := (@IMSELL_U _).
+Local Notation U := (@IMSELL_U _).
 
 Definition IMSELL_sig3 := 
   { S : IMSELL_sig | exists a b i : S, a ≤ i /\ b ≤ i /\ a ≰ b /\ b ≰ a 

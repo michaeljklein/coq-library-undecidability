@@ -1,5 +1,5 @@
 Set Implicit Arguments.
-From Stdlib Require Import Morphisms Lia Finite.
+From Stdlib Require Import Morphisms Lia .
 From Undecidability.HOU Require Import std.std.
 From Undecidability.HOU.calculus Require Import 
   prelim terms syntax semantics confluence. 

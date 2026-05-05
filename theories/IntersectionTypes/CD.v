@@ -29,7 +29,7 @@ Inductive sty : Type :=
   | arr : sty -> list sty -> sty -> sty.
 
 (* a type is a (non-empty) list of strict types *)
-Abbreviation ty := (sty * list sty)%type.
+Notation ty := (sty * list sty)%type.
 
 (* Coppo-Dezani Intersection Type System *)
 Inductive type_assignment (Gamma : list ty) : term -> sty -> Prop :=

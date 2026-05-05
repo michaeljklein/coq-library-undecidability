@@ -200,7 +200,7 @@ Section bsm_mm0_simulator.
 
     Definition bsm_mm0_sim := Q ++ mm_zeroify tmp1 (code_end (1,Q)).
 
-    Abbreviation R := bsm_mm0_sim.
+    Notation R := bsm_mm0_sim.
 
     Theorem bsm_mm0_sim_spec v w : 
            v ⋈ w 

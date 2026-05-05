@@ -494,8 +494,8 @@ Qed.
 Lemma list_numerals_nodup n :
   NoDup (list_numerals n).
 Proof.
-  apply Finite.Injective_map_NoDup.
-  - intros k k'. apply hfs_numeral_inj.
+  apply NoDup_map_NoDup_ForallPairs.
+  - intros k k' _ _. apply hfs_numeral_inj.
   - apply list_n_nodup.
 Qed.
 

@@ -38,8 +38,8 @@ Set Implicit Arguments.
 Arguments bsm_pop {n}.
 Arguments bsm_push {n}.
 
-Abbreviation POP  := bsm_pop.
-Abbreviation PUSH := bsm_push.
+Notation POP  := bsm_pop.
+Notation PUSH := bsm_push.
 
 (* ** Semantics for BSM *)
 

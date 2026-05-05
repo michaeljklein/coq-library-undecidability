@@ -7,7 +7,7 @@ From Stdlib Require Import Vectors.Vector.
 From Undecidability.Shared.Libs.PSL.Vectors Require Import Vectors.
 From Stdlib Require Import EqdepFacts.
 
-Local Abbreviation vec := t.
+Local Notation vec := t.
 
 From Undecidability Require Export FOL.Syntax.Core.
 

@@ -14,10 +14,10 @@ Local Unset Strict Implicit.
 From Stdlib Require Import Morphisms.
 
 
-Local Abbreviation vec := Vector.t.
+Local Notation vec := Vector.t.
 
-#[local] Abbreviation term' := (term sig_empty).
-#[local] Abbreviation form' := (form sig_empty _ _ falsity_on).
+#[local] Notation term' := (term sig_empty).
+#[local] Notation form' := (form sig_empty _ _ falsity_on).
 
 (* ** Semantics *)
 

@@ -14,7 +14,7 @@ Section Fix_Sigma.
 
   Variable sig : Type.
 
-  Abbreviation tape := (tape sig).
+  Notation tape := (tape sig).
 
   (* ** Definition of the tape *)
   
@@ -219,7 +219,7 @@ Tactic Notation "simpl_vector" "in" "*" :=
          end;
   simpl_vector.
 
-Create Rewrite HintDb tape.
+Create HintDb tape.
 
 #[export] Hint Rewrite tapeToList_move : tape.
 #[export] Hint Rewrite tapeToList_move_R : tape.
@@ -241,7 +241,7 @@ Lemma nth_map2' (A B C : Type) (f : A -> B -> C) (n : nat) (v1 : Vector.t A n) (
   (VectorDef.map2 f v1 v2)[@k] = f v1[@k] v2[@k].
 Proof. erewrite VectorSpec.nth_map2; eauto. Qed.
 
-Create Rewrite HintDb vector.
+Create HintDb vector.
 
 #[export] Hint Rewrite @nth_map' : vector.
 #[export] Hint Rewrite @nth_map2' : vector.
@@ -705,7 +705,7 @@ Section Semantics.
 
   Variable sig : finType.
   
-  Abbreviation TM := (TM sig).
+  Notation TM := (TM sig).
   (* Labelled Multi-Tape Turing Machines *)
   Definition pTM (F: Type) (n:nat) := { M : TM n & state M -> F }.
   

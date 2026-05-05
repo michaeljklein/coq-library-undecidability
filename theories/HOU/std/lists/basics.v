@@ -1,5 +1,5 @@
 Set Implicit Arguments.
-From Stdlib Require Import List Arith Lia Morphisms Finite Init.Wf.
+From Stdlib Require Import List Arith Lia Morphisms Init.Wf.
 From Undecidability.HOU Require Import std.decidable.
 Import ListNotations.
 
@@ -14,7 +14,7 @@ Notation "A === B" := (seteq A B) (at level 70).
 Notation "| A |" := (length A) (at level 65).
 
 Create HintDb listdb.
-Create Rewrite HintDb listdb.
+Create HintDb listdb.
 
 Section BasicLemmas.
 

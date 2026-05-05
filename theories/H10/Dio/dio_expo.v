@@ -22,8 +22,8 @@ From Undecidability.H10.Dio
 
 Set Implicit Arguments.
 
-Local Abbreviation power := (mscal mult 1).
-Local Abbreviation expo := (mscal mult 1).
+Local Notation power := (mscal mult 1).
+Local Notation expo := (mscal mult 1).
 
 (* Here one can witness how workable is automation of recognition
     of Diophantine shapes.

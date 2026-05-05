@@ -18,7 +18,7 @@ Proof.
   cbn. intros x. eapply dupfreeCount.
   - clear x. induction n as [|n IH]; simpl; constructor.
     + now intros [? [? ?]]%in_map_iff.
-    + apply (Finite.Injective_map_NoDup (@Fin.FS_inj n) IH).
+    + apply NoDup_map_NoDup_ForallPairs; [intros x y _ _; apply Fin.FS_inj | exact IH].
   - now induction x; [left|right; apply in_map].
 Defined.
 

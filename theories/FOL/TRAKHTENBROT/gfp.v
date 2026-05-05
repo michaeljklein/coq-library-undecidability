@@ -70,7 +70,7 @@ Section gfp.
 
   Definition gfp x y := forall n, i n x y.
 
-  Abbreviation I := (@eq M).
+  Notation I := (@eq M).
 
   Hypothesis HF1 : I ⊆ F I.    (* Reflexivity *)
 

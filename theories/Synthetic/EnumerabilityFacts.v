@@ -20,7 +20,7 @@ Proof.
 Qed.
 
 Definition enumerator__T' X f := forall x : X, exists n : nat, f n = Some x.
-Abbreviation enumerator__T f X := (enumerator__T' X f).
+Notation enumerator__T f X := (enumerator__T' X f).
 Definition enumerable__T X := exists f : nat -> option X, enumerator__T f X.
 
 Lemma semi_decider_enumerator {X} {p : X -> Prop} {e f} :

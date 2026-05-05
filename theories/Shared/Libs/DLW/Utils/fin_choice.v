@@ -111,7 +111,7 @@ Proof.
   apply pos_eq_dec.
 Qed.
 
-Abbreviation pos_reif := pos_reification.
+Notation pos_reif := pos_reification.
 
 Fact vec_reif X n (R : pos n -> X -> Prop) : (forall p, ex (R p)) -> exists v, forall p, R p (vec_pos v p).
 Proof.

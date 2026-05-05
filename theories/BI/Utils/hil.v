@@ -22,7 +22,7 @@ Section IL.
 
   Variables (prop : Set).
 
-  Abbreviation µ := (λ _ : BI_conn, true).
+  Notation µ := (λ _ : BI_conn, true).
 
   Implicit Type (Φ : BI_form µ prop → Prop).
 

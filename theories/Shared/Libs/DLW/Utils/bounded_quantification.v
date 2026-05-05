@@ -99,7 +99,7 @@ Qed.
 
 (* equal_upto m f g means f 0 = g 0, ... f (m-1) = g (m-1) *)
 
-Local Abbreviation equal_upto := (fun m (f g : nat -> nat) => forall n, n < m -> f n = g n).
+Local Notation equal_upto := (fun m (f g : nat -> nat) => forall n, n < m -> f n = g n).
 
 (* Given a predicate P over nat * (nat -> nat), which is supposed to be finitary 
 
